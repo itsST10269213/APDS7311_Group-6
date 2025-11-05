@@ -1,0 +1,43 @@
+name: DevSecOps Security Pipeline
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  security:
+    name: Run Security Checks
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: |
+          cd backend
+          npm install
+          cd ../frontend
+          npm install
+
+      - name: Run backend security check (npm audit)
+        run: |
+          cd backend
+          npm audit --audit-level=moderate
+
+      - name: Run frontend security check (npm audit)
+        run: |
+          cd frontend
+          npm audit --audit-level=moderate
+
+      - name: Run ESLint for static code analysis
+        run: |
+          cd frontend
+          npx eslint . --ext .js,.jsx
