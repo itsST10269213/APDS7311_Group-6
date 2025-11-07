@@ -46,21 +46,25 @@ Open the backend folder.
 
 Run npm install to install dependencies.
 
-Run npm start to launch the backend server on http://localhost:3001
+Run npm run dev to launch the backend server 
 .
 
 Open the frontend folder.
 
 Run npm install to install frontend dependencies.
 
-Run npm start to launch the React frontend on http://localhost:3000
+Run npm start to launch the React frontend
 .
 
-Once both servers are running, the application can be accessed in a browser via http://localhost:3000
+Once both servers are running, the application can be accessed in a browser
 
 🧪 Security and Validation
 
 Static Login and Authentication
+
+Testing Users:
+Customer: Name: John Doe, Account Number: 12345678, Password: Password123
+Admin: Name: Matthew Bishop, Account Number: 23456789, Password: Password234
 
 Users can only log in using predefined credentials.
 
