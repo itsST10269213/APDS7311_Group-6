@@ -1,6 +1,6 @@
-🌍 International Payments Portal
+🌍 International Payments System
 
-The International Payments Portal is a secure full-stack web application built with React (frontend) and Node.js with Express (backend). The system allows customers to submit international payment requests through trusted systems such as SWIFT, Mastercard, and VISA, while administrators can review, approve, or reject these requests.
+The International Payments System is a secure full-stack web application built with React (frontend) and Node.js with Express (backend). The system allows customers to submit international payment requests through trusted systems such as SWIFT, Mastercard, and VISA, while administrators can review, approve, or reject these requests.
 
 The project demonstrates strong software engineering principles, focusing on DevSecOps, authentication security, input validation, and continuous integration through automated pipelines.
 
