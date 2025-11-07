@@ -4,6 +4,17 @@ The International Payments Portal is a secure full-stack web application built w
 
 The project demonstrates strong software engineering principles, focusing on DevSecOps, authentication security, input validation, and continuous integration through automated pipelines.
 
+🧰 Technologies Used
+
+Frontend: React, Axios, CSS
+Backend: Node.js, Express, Mongoose
+Database: MongoDB
+Authentication: bcrypt, JWT
+Validation: validator.js, Regex
+CI/CD: GitHub Actions, SonarCloud
+Security: npm audit, express-brute
+
+
 🚀 Key Features
 
 Authentication
@@ -109,13 +120,3 @@ Payment options such as SWIFT, Mastercard, and VISA were chosen after research i
 Implemented JWT token expiry and secure headers for added protection.
 
 Integrated DevSecOps practices using automated workflows and static analysis tools for better software delivery assurance.
-
-🧰 Technologies Used
-
-Frontend: React, Axios, CSS
-Backend: Node.js, Express, Mongoose
-Database: MongoDB
-Authentication: bcrypt, JWT
-Validation: validator.js, Regex
-CI/CD: GitHub Actions, SonarCloud
-Security: npm audit, express-brute
