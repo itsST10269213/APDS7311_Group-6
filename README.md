@@ -7,6 +7,7 @@ The project demonstrates strong software engineering principles, focusing on Dev
 🧰 Technologies Used
 
 Frontend: React, Axios, CSS
+
 Backend: Node.js, Express, Mongoose
 Database: MongoDB
 Authentication: bcrypt, JWT
