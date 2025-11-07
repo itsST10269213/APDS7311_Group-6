@@ -63,8 +63,10 @@ Once both servers are running, the application can be accessed in a browser
 Static Login and Authentication
 
 Testing Users:
-Customer: Name: John Doe, Account Number: 12345678, Password: Password123
-Admin: Name: Matthew Bishop, Account Number: 23456789, Password: Password234
+
+> Customer: Name: John Doe, Account Number: 12345678, Password: Password123
+
+> Admin: Name: Matthew Bishop, Account Number: 23456789, Password: Password234
 
 Users can only log in using predefined credentials.
 
