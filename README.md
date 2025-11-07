@@ -94,7 +94,7 @@ Optional route and endpoint testing to verify API stability.
 
 This ensures continuous integration, code quality monitoring, and proactive vulnerability detection.
 
-SonarClud Report:
+SonarCloud Report:
 <img width="940" height="468" alt="image" src="https://github.com/user-attachments/assets/9b8f38f2-a831-4e4a-9ee5-fd137ed24230" />
 
 <img width="940" height="391" alt="image" src="https://github.com/user-attachments/assets/2085ef9f-5ed4-4b04-bf6a-7a50878c1a65" />
